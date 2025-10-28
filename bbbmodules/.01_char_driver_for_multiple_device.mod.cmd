@@ -1,0 +1,1 @@
+cmd_/home/subhash/Workspace/bbbmodules/01_char_driver_for_multiple_device.mod := { echo  /home/subhash/Workspace/bbbmodules/01_char_driver_for_multiple_device.o;  echo; } > /home/subhash/Workspace/bbbmodules/01_char_driver_for_multiple_device.mod

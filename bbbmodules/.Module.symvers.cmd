@@ -1,0 +1,1 @@
+cmd_/home/subhash/Workspace/bbbmodules/Module.symvers := sed 's/ko$$/o/' /home/subhash/Workspace/bbbmodules/modules.order | scripts/mod/modpost -m    -o /home/subhash/Workspace/bbbmodules/Module.symvers -e    -T -
